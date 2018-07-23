@@ -1,5 +1,5 @@
 # My App Name
-"GroceryCompare" lets you search for the cheapest groceries from many of the popular grocery shops.
+"GroceryCompare" lets you search for the cheapest groceries from many of the popular grocery stores.
 ​
 ## Audience
 "GroceryCompare" targets students or adults of all ages who would like to check for the cheapest grocery prices in stores. This app will fit the needs of those who want to save money and get the best prices. 

@@ -18,10 +18,10 @@ A user opens the app and is taken to a page where they can select a grocery item
 sketches in book!
 ​
 ## Controllers
-MainViewController - Is the initial view controller / brief description of app / explore button.
-CategoryViewController - Let's you choose the category of groceries from a table view cell. 
-ItemViewController - Let's you select a specific food item from the category.
-CompareViewController - shows a table view cell of 4 popular grocery stores.
+<ls>MainViewController - Is the initial view controller / brief description of app / explore button. </ls>
+<ls>CategoryViewController - Let's you choose the category of groceries from a table view cell. </ls>
+<ls>ItemViewController - Let's you select a specific food item from the category. </ls>
+<ls>CompareViewController - shows a table view cell of 4 popular grocery stores. </ls>
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]

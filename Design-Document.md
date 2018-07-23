@@ -1,0 +1,49 @@
+# My App Name
+"GroceryCompare" lets you search for the cheapest groceries from many of the popular grocery shops.
+​
+## Audience
+"GroceryCompare" targets students or adults of all ages who would like to check for the cheapest grocery prices in stores. This app will fit the needs of those who want to save money and get the best prices. 
+​
+## Experience
+A user opens the app and is taken to a page where they can select a grocery item, to check prices compared to other grocery stores. 
+​
+# Technical
+## Models
+First page - 2 UITextViews / 1 UIButton
+Second page - Navigation bar / Search tab / table view cell
+Third page - Navigation bar / Search tab / table view cell
+Fourth page - Table view cell for price comparison
+​
+## Views
+sketches in book!
+​
+## Controllers
+MainViewController - Is the initial view controller / brief description of app / explore button.
+CategoryViewController - Let's you choose the category of groceries from a table view cell. 
+ItemViewController - Let's you select a specific food item from the category.
+CompareViewController - shows a table view cell of 4 popular grocery stores.
+​
+## Other
+[Any other frameworks / things we will need? Helpers? Services?]
+​
+# Weekly Milestone
+## Week 4 - Usable Build
+[List of tasks needed to be complete before you can start user testing]
+- task 1
+- task 2
+- task 3
+- [...]
+​
+## Week 5 - Finish Features
+[List of tasks to complete the implementation of features]
+- task 1
+- task 2
+- task 3
+- [...]
+​
+## Week 6 - Polish
+[List of tasks needed to polish and ship to the app store]
+- task 1
+- task 2
+- task 3
+- [...]

@@ -5,7 +5,7 @@
 "GroceryCompare" targets students or adults of all ages who would like to check for the cheapest grocery prices in stores. This app will fit the needs of those who want to save money and get the best prices. Users can use the app before they go out grocery shopping.
 ​
 ## Experience
-A user opens the app and is taken to a page where they can select a grocery item, to check prices compared to other grocery stores. 
+A user opens the app and is taken to a page where they can select a grocery item, to check prices compared to other grocery stores. This app has a main focus to find the cheapest grocery price.
 ​
 # Technical
 ## Models

@@ -24,7 +24,7 @@ sketches in book!
 <ls>CompareViewController - shows a table view cell of 4 popular grocery stores. </ls>
 ​
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+Grocery shops API 
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build

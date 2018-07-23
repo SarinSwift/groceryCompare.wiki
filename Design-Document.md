@@ -9,10 +9,10 @@ A user opens the app and is taken to a page where they can select a grocery item
 ​
 # Technical
 ## Models
-<ls> First page - 2 UITextViews / 1 UIButton </ls>
-<ls>Second page - Navigation bar / Search tab / table view cell </ls>
-<ls>Third page - Navigation bar / Search tab / table view cell </ls>
-<ls>Fourth page - Table view cell for price comparison </ls>
+<br> First page - 2 UITextViews / 1 UIButton </br>
+<br>Second page - Navigation bar / Search tab / table view cell </br>
+<br>Third page - Navigation bar / Search tab / table view cell </br>
+<br>Fourth page - Table view cell for price comparison </br>
 ​
 ## Views
 sketches in book!
